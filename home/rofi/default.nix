@@ -3,8 +3,7 @@
   lib,
   pkgs,
   ...
-}:
-{
+}: {
   programs.rofi = {
     enable = true;
     theme = ./themes/squared.rasi;
@@ -19,4 +18,5 @@
     rofi-rbw-wayland
     networkmanager_dmenu # TODO: make config reproducible
   ];
+  xdg.configFile."networkmanager-dmenu/config.ini".source = ./nmdmenu_config.ini;
 }
